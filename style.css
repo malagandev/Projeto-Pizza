@@ -1,0 +1,230 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Alegreya+Sans:ital,wght@0,100;0,300;0,400;0,500;0,700;0,800;0,900;1,100;1,300;1,400;1,500;1,700;1,800;1,900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+
+#titulo{ 
+text-align: center;
+font-family: "Poppins", sans-serif;
+color: #ffff00c9;
+margin: 0px;
+padding: 0px;
+}
+
+*{
+margin: 0px;
+padding: 0;
+box-sizing: border-box;
+ }
+
+#titulo{
+background-color: #ECF8F8;  
+
+ }
+
+ ul {
+  padding-left: 0;
+  list-style-position: inside;
+}
+
+ #bordapretatitulo{ 
+border: solid 3px black; 
+ }
+
+
+ .menu {
+  display: flex;
+  justify-content: space-between;
+}
+
+#imginicio {
+  display: flex;
+  align-items: center; /* alinha verticalmente */
+  gap: 16px;           /* espaço entre imagem e texto */
+}
+
+#Sabores{
+   display: flex;
+  justify-content: space-between;
+  background-color: #ECF8F8;
+ }
+
+#Sabores1{ 
+
+margin-left: 4px;
+
+
+}
+
+p{
+  font-family: 'Open Sans';
+  font-size: 1.2em;
+  color: white;
+  
+ }
+
+
+ #escolhas{
+   display: flex;
+  justify-content: space-between;
+   font-family: "Oswald", sans-serif;
+   margin-top: 10px;
+ font-size: 1.5em;
+ color: white;
+ }
+
+
+ #formsescolhas{
+   display: flex;
+   justify-content: space-between;
+ }
+
+#escolhacarne{
+  
+  margin-left: 2px;
+ font-family: "Oswald", sans-serif;
+
+ color: white;
+ }
+
+ #escolhadoce{
+  margin-right: 8px;
+ }
+
+
+ option{
+  font-family: "Oswald", sans-serif;
+  color: black;
+  background-color: yellow;
+}
+
+select{
+  border-radius: 1px;
+  width: 16em;
+  height: 2em;
+font-family: "Oswald", sans-serif;
+
+ }
+
+
+#select1{
+  margin-left: 3em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#select2{
+  margin-left: 3em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+#select3{
+  margin-right: 1em;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+}
+
+button{ 
+  border-radius: 8px;
+ width: 70px; 
+ height: 30px;
+ background-color: #F1C40F;
+}
+
+/* #27AE60; */
+
+.adicionar:hover{ 
+  background-color: #27AE60;
+}
+
+.remover:hover{ 
+  background-color: #f10f0f;
+}
+
+.remover
+
+.acoes {
+  display: flex;
+  gap: 10px; /* espaço entre os botões */
+}
+
+.quantidades
+{
+  width: 3em;
+  height: 2em;
+
+}
+h3{ 
+margin-top: 8px;
+font-family: "Pacifico", cursive;
+font-size: 2em;
+}
+
+.doce{ 
+  background: linear-gradient(90deg, #FF4D6D, #FFD166, #49306B);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+ }
+
+ .carne {
+  background: linear-gradient(
+    90deg,
+    #8B0000, 
+    #B22222, 
+    #8B4513  
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-weight: bold;
+}
+
+.vegetariana {
+  background: linear-gradient(
+    90deg,
+    #2ECC71, 
+    #27AE60, 
+    #F1C40F  
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  font-weight: bold;
+}
+
+ #titulo2 { 
+ font-family: "Alegreya Sans", sans-serif;
+ text-align: center;
+ font-size: 2.5em;
+ margin-top:60px;
+ color: #ffffff;
+ }
+
+
+
+li{
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2em
+ }
+
+body{ 
+
+background-color: #ff0000;
+
+}
